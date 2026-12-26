@@ -1,0 +1,1207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="HalaLoya — an independent innovation and research platform exploring AI, responsible technology, non-invasive neurotechnology and emerging scientific ideas.">
+<meta property="og:title" content="HalaLoya | AI, Innovation & Research">
+<meta property="og:description" content="Explore HalaLoya’s innovation projects, independent research directions and emerging technology concepts.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://halas9370-a11y.github.io/">
+  <title>HalaLoya | Intelligent Technology for Human Potential</title> 
+
+  
+
+<style>
+
+*{
+margin:0;
+padding:0;
+box-sizing:border-box;
+}
+
+html{
+scroll-behavior:smooth;
+}
+
+body{
+font-family:Arial,Helvetica,sans-serif;
+background:#05070b;
+color:#f5f7fb;
+line-height:1.6;
+overflow-x:hidden;
+}
+
+body:before{
+content:"";
+position:fixed;
+width:700px;
+height:700px;
+top:-300px;
+right:-250px;
+background:radial-gradient(circle,rgba(71,111,255,.16),transparent 65%);
+pointer-events:none;
+z-index:-1;
+}
+
+nav{
+position:fixed;
+top:0;
+left:0;
+width:100%;
+padding:22px 7%;
+display:flex;
+justify-content:space-between;
+align-items:center;
+background:rgba(5,7,11,.72);
+backdrop-filter:blur(18px);
+border-bottom:1px solid rgba(255,255,255,.06);
+z-index:1000;
+}
+
+.logo{
+font-size:22px;
+font-weight:bold;
+letter-spacing:4px;
+}
+
+nav a{
+color:#b7bfce;
+text-decoration:none;
+font-size:13px;
+margin-left:0;
+transition:.3s;
+}
+
+.nav-links{
+display:flex;
+align-items:center;
+gap:22px;
+}
+
+.language-toggle{
+flex-shrink:0;
+border:1px solid #4c5971;
+border-radius:999px;
+padding:9px 13px;
+background:rgba(255,255,255,.04);
+color:#f5f7fb;
+font:inherit;
+font-size:12px;
+cursor:pointer;
+transition:.25s;
+}
+
+.language-toggle:hover{
+background:#fff;
+color:#05070b;
+}
+
+html[dir="rtl"] body{
+direction:rtl;
+}
+
+html[dir="rtl"] nav{
+direction:rtl;
+}
+
+html[dir="rtl"] .hero-content,
+html[dir="rtl"] section{
+text-align:right;
+}
+
+html[dir="rtl"] .about-side{
+border-left:0;
+padding-left:0;
+border-right:1px solid #29303d;
+padding-right:30px;
+}
+
+html[dir="rtl"] .contact{
+text-align:center;
+}
+
+html[dir="rtl"] h1{
+letter-spacing:0;
+direction:ltr;
+text-align:right;
+}
+
+html[dir="rtl"] .buttons{
+flex-direction:row;
+}
+
+@media(max-width:800px){
+.nav-links{display:none;}
+nav{gap:12px;}
+.language-toggle{margin-inline-start:auto;}
+}
+
+nav a:hover{
+color:white;
+}
+
+.hero{
+min-height:100vh;
+display:flex;
+align-items:center;
+padding:150px 7% 100px;
+position:relative;
+}
+
+.hero:after{
+content:"";
+position:absolute;
+width:520px;
+height:520px;
+left:-250px;
+bottom:-200px;
+background:radial-gradient(circle,rgba(0,210,255,.10),transparent 65%);
+pointer-events:none;
+}
+
+.hero-content{
+max-width:1000px;
+}
+
+.eyebrow{
+font-size:12px;
+letter-spacing:5px;
+color:#8d9ab5;
+margin-bottom:28px;
+}
+
+h1{
+font-size:clamp(70px,12vw,150px);
+line-height:.88;
+letter-spacing:-7px;
+margin-bottom:35px;
+}
+
+.hero h2{
+font-size:clamp(26px,4vw,50px);
+font-weight:400;
+max-width:900px;
+line-height:1.15;
+margin-bottom:30px;
+}
+
+.hero p{
+max-width:720px;
+font-size:18px;
+color:#929aaa;
+margin-bottom:40px;
+}
+
+.buttons{
+display:flex;
+gap:14px;
+flex-wrap:wrap;
+}
+
+.button{
+display:inline-block;
+padding:14px 25px;
+border:1px solid #4c5971;
+border-radius:50px;
+color:white;
+text-decoration:none;
+font-size:14px;
+transition:.3s;
+}
+
+.button:hover{
+background:white;
+color:#05070b;
+}
+
+.button.primary{
+background:white;
+color:#05070b;
+border-color:white;
+}
+
+section{
+padding:120px 7%;
+}
+
+.section-tag{
+font-size:11px;
+letter-spacing:4px;
+color:#77849e;
+margin-bottom:20px;
+}
+
+.section-title{
+font-size:clamp(40px,6vw,78px);
+line-height:1;
+letter-spacing:-3px;
+margin-bottom:28px;
+}
+
+.section-intro{
+max-width:760px;
+font-size:18px;
+color:#929aaa;
+}
+
+.about{
+background:#080b11;
+}
+
+.about-grid{
+display:grid;
+grid-template-columns:1.2fr .8fr;
+gap:80px;
+margin-top:65px;
+}
+
+.about-text{
+font-size:22px;
+color:#c7cdd8;
+line-height:1.7;
+}
+
+.about-side{
+border-left:1px solid #29303d;
+padding-left:30px;
+color:#8f98a8;
+}
+
+.about-side strong{
+display:block;
+color:white;
+font-size:30px;
+margin-bottom:8px;
+}
+
+.projects-grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:20px;
+margin-top:65px;
+}
+
+.project{
+min-height:350px;
+padding:35px;
+border:1px solid #1d2532;
+border-radius:22px;
+background:linear-gradient(145deg,#0b1018,#070a10);
+position:relative;
+overflow:hidden;
+transition:.4s;
+}
+
+.project:before{
+content:"";
+position:absolute;
+width:250px;
+height:250px;
+right:-100px;
+top:-100px;
+background:radial-gradient(circle,rgba(70,100,255,.13),transparent 65%);
+}
+
+.project img{
+max-width:100%;
+max-height:220px;
+object-fit:contain;
+background:#080b11;
+border-radius:12px;
+display:block;
+margin:14px 0;
+}
+
+.project:hover{
+transform:translateY(-7px);
+border-color:#53617b;
+}
+
+.project-number{
+font-size:12px;
+letter-spacing:3px;
+color:#68758e;
+margin-bottom:80px;
+}
+
+.project h3{
+font-size:29px;
+margin-bottom:15px;
+position:relative;
+}
+
+.project p{
+color:#8f98a8;
+max-width:500px;
+position:relative;
+}
+
+.project-link{
+display:inline-block;
+margin-top:28px;
+color:#dce2ec;
+text-decoration:none;
+font-size:13px;
+position:relative;
+}
+
+.responsible{
+background:#090d14;
+}
+
+.responsible-box{
+margin-top:60px;
+padding:55px;
+border:1px solid #263143;
+border-radius:25px;
+background:linear-gradient(120deg,#0c121c,#080b11);
+}
+
+.responsible-box h3{
+font-size:35px;
+margin-bottom:18px;
+}
+
+.responsible-box p{
+max-width:800px;
+color:#969faf;
+font-size:17px;
+}
+
+.principles{
+display:grid;
+grid-template-columns:repeat(4,1fr);
+gap:15px;
+margin-top:40px;
+}
+
+.principle{
+border-top:1px solid #30394a;
+padding-top:18px;
+color:#b4bcc9;
+font-size:14px;
+}
+
+.research{
+background:#05070b;
+}
+
+.research-grid{
+display:grid;
+grid-template-columns:repeat(2,1fr);
+gap:20px;
+margin-top:60px;
+}
+
+.research-card{
+padding:30px;
+border-top:1px solid #29313e;
+}
+
+.research-card h3{
+font-size:23px;
+margin-bottom:12px;
+}
+
+.research-card p{
+color:#8f98a8;
+}
+
+.research-status{
+margin-top:16px;
+font-size:12px;
+color:#b8c5dc !important;
+}
+
+.contact{
+text-align:center;
+padding-bottom:150px;
+background:#080b11;
+}
+
+.contact .section-intro{
+margin:0 auto 40px;
+}
+
+footer{
+border-top:1px solid #1c232e;
+padding:35px 7%;
+display:flex;
+justify-content:space-between;
+color:#687181;
+font-size:12px;
+}
+
+@media(max-width:800px){
+
+nav{
+padding:18px 5%;
+}
+
+.nav-links{
+display:none;
+}
+
+.hero{
+padding-left:5%;
+padding-right:5%;
+}
+
+section{
+padding-left:5%;
+padding-right:5%;
+}
+
+h1{
+letter-spacing:-4px;
+}
+
+.about-grid,
+.projects-grid,
+.research-grid{
+grid-template-columns:1fr;
+}
+
+.principles{
+grid-template-columns:1fr 1fr;
+}
+
+.responsible-box{
+padding:35px 25px;
+}
+
+footer{
+flex-direction:column;
+gap:10px;
+}
+
+}
+
+@media(max-width:500px){
+
+.principles{
+grid-template-columns:1fr;
+}
+
+.project{
+min-height:300px;
+}
+
+}
+
+</style>
+</head>
+
+<body>
+<nav>
+
+<div class="logo">HALALOYA</div>
+
+<div class="nav-links">
+
+<a href="#about">About</a>
+<a href="about.html">About Hala</a>
+<a href="portfolio.html">Professional Portfolio</a>
+<a href="#projects">Projects</a>
+<a href="#responsible">Responsible AI</a>
+
+<a href="#research">Research</a>
+<a href="research.html">Research Portfolio</a>
+<a href="#development">R&D</a>
+<a href="#contact">Contact</a>
+
+</div>
+
+<button class="language-toggle" id="language-toggle" type="button" aria-label="Switch language">EN | العربية</button>
+
+</nav>
+
+
+<header class="hero">
+
+<div class="hero-content">
+
+<div class="eyebrow">
+AI • INNOVATION • RESEARCH
+</div>
+
+<h1>HALALOYA</h1>
+
+<h2>
+Where Human Potential Meets Intelligent Technology.
+</h2>
+
+<p>
+An independent innovation and research platform exploring
+Artificial Intelligence, responsible technology, neurotechnology,
+nanotechnology and emerging scientific ideas.
+</p>
+
+<div class="buttons">
+
+<a class="button primary" href="#projects">
+Explore Projects
+</a>
+
+<a class="button" href="#research">
+Explore Research
+</a>
+
+<a class="button" href="portfolio.html">
+Professional Portfolio
+</a>
+
+</div>
+
+</div>
+
+</header>
+
+
+<section id="about" class="about">
+
+<div class="section-tag">
+01 — ABOUT HALALOYA
+</div>
+
+<h2 class="section-title">
+Ideas become<br>experiments.
+</h2>
+
+<div class="about-grid">
+
+<div class="about-text">
+
+HalaLoya explores the intersection of artificial intelligence,
+human potential and emerging technologies.
+
+The platform brings together ideas, research and experimental
+concepts with the goal of transforming interdisciplinary
+thinking into meaningful technological solutions.
+
+</div>
+
+<div class="about-side">
+
+<strong>AI</strong>
+Artificial Intelligence
+
+<br><br>
+
+<strong>Human</strong>
+Human-centered innovation
+
+<br><br>
+
+<strong>Future</strong>
+Emerging technologies
+
+</div>
+
+</div>
+
+</section>
+
+
+<section id="projects">
+
+<div class="section-tag">
+02 — INNOVATION
+</div>
+
+<h2 class="section-title">
+Projects in motion.
+</h2>
+
+<p class="section-intro">
+A portfolio of experimental ideas and technology concepts
+exploring new possibilities across AI, neuroscience,
+nanotechnology and responsible innovation.
+</p>
+
+
+<div class="projects-grid">
+
+
+<article class="project">
+
+<div class="project-number">
+PROJECT 01
+</div>
+
+<h3>
+HalaLoya 40+
+</h3>
+
+<p>
+An AI-powered platform designed to support women entering
+a new stage of life through personalized interaction,
+memory, emotional intelligence and journey planning.
+</p>
+
+<img src="WhatsApp%20Image%202026-08-22%20at%205.48.53%20PM.jpeg" alt="HalaLoya 40+ app interface preview — screen one" style="max-width: 100%; height: auto; margin-bottom: 10px;">
+<img src="WhatsApp%20Image%202026-08-22%20at%205.48.56%20PM.jpeg" alt="HalaLoya 40+ app interface preview — screen two" style="max-width: 100%; height: auto; margin-bottom: 10px;">
+<img src="WhatsApp%20Image%202026-08-22%20at%205.49.51%20PM.jpeg" alt="HalaLoya 40+ app interface preview — screen three" style="max-width: 100%; height: auto;">
+<a class="project-link" href="halaloya40.html">
+Explore project →
+</a>
+</article>
+
+
+<article class="project">
+
+<div class="project-number">
+PROJECT 02
+</div>
+
+<h3>
+Non-Invasive Brain Interface
+</h3>
+
+<p>
+Exploring AI-assisted brain-computer interface concepts
+aimed at enabling human-computer interaction without
+surgical brain implantation.
+</p>
+<a class="project-link" href="brain-interface.html">
+Research concept →
+</a>
+
+</article>
+
+
+<article class="project">
+
+<div class="project-number">
+PROJECT 03
+</div>
+
+<h3>
+AI × Nanotechnology
+</h3>
+
+<p>
+Exploring intelligent soil and environmental analysis
+for petroleum-related applications through the combination
+of nanotechnology, sensing and artificial intelligence.
+</p>
+
+<a class="project-link" href="nanotechnology.html">
+Research concept →
+</a>
+
+</article>
+
+
+<article class="project">
+
+<div class="project-number">
+PROJECT 04
+</div>
+
+<h3>
+Responsible AI
+</h3>
+
+<p>
+Exploring practical approaches to transparency,
+human oversight, privacy, fairness and accountability
+in AI-powered products and services.
+</p>
+
+<a class="project-link" href="#responsible">
+Explore principles →
+</a>
+
+</article>
+
+<article class="project">
+<div class="project-number">
+PROJECT 05
+</div>
+<h3>
+HalaLoya AI Drilling Assistant
+</h3>
+<p>
+A proposed decision-support system combining pre-drilling sample and geological assessment with monitoring of available drilling data to help engineers assess potential risks.
+</p>
+<a class="project-link" href="ai-drilling-assistant.html">
+Research concept →
+</a>
+</article>
+
+</div>
+
+</section>
+
+
+<section id="responsible" class="responsible">
+
+<div class="section-tag">
+03 — RESPONSIBLE AI
+</div>
+
+<h2 class="section-title">
+Technology with<br>responsibility.
+</h2>
+
+<div class="responsible-box">
+
+<h3>
+Responsible AI is part of the design.
+</h3>
+
+<p>
+HalaLoya explores responsible approaches to artificial
+intelligence with attention to transparency, fairness,
+privacy, accountability and meaningful human oversight.
+The objective is to build technology that is not only
+innovative, but also aligned with human values and
+societal needs.
+</p>
+
+<div class="principles">
+
+<div class="principle">
+Transparency
+</div>
+
+<div class="principle">
+Fairness
+</div>
+
+<div class="principle">
+Privacy
+</div>
+
+<div class="principle">
+Human Oversight
+</div>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section id="research" class="research">
+
+<div class="section-tag">
+04 — RESEARCH
+</div>
+
+<h2 class="section-title">
+Questions worth<br>exploring.
+</h2>
+
+<p class="section-intro">
+Interdisciplinary research interests connecting artificial
+intelligence with neuroscience, nanotechnology, energy and
+human-centered technology.
+</p>
+
+
+<div class="research-grid">
+
+<div class="research-card">
+
+<h3>
+Artificial Intelligence
+</h3>
+
+<p>
+Responsible AI, human-centered systems, AI agents,
+intelligent applications and emerging AI architectures.
+</p>
+
+</div>
+
+
+<div class="research-card">
+
+<h3>
+Neurotechnology
+</h3>
+
+<p>
+Brain-computer interfaces, non-invasive sensing and
+AI-assisted interpretation of human intent.
+</p>
+
+</div>
+
+
+<div class="research-card">
+
+<h3>
+Nanotechnology
+</h3>
+
+<p>
+Exploring nanoscale sensing and intelligent analysis
+for environmental and industrial applications.
+</p>
+
+</div>
+
+
+<div class="research-card">
+
+<h3>
+Emerging Technology
+</h3>
+
+<p>
+Interdisciplinary exploration across energy,
+advanced technology and future human-machine systems.
+</p>
+
+</div>
+
+</div>
+
+</section>
+<section id="development">
+
+<div class="section-tag">
+05 — RESEARCH & DEVELOPMENT
+</div>
+
+<h2 class="section-title">
+From questions<br>to possibilities.
+</h2>
+
+<p class="section-intro">
+HalaLoya explores emerging technologies through a
+research-and-development approach that connects scientific
+questions, experimental concepts and future technological
+possibilities.
+</p>
+
+<div class="research-grid">
+
+<div class="research-card">
+
+<h3>
+Research Questions
+</h3>
+
+<p>
+Exploring scientific and technological questions at the
+intersection of artificial intelligence, neuroscience,
+nanotechnology and human-centered technology.
+</p>
+
+</div>
+
+
+<div class="research-card">
+
+<h3>
+Experimental Concepts
+</h3>
+
+<p>
+Developing interdisciplinary concepts that can be explored,
+tested and refined through research, experimentation and
+emerging AI technologies.
+</p>
+
+</div>
+
+
+<div class="research-card">
+
+<h3>
+Technology Exploration
+</h3>
+
+<p>
+Investigating how emerging technologies can be combined to
+create new approaches to complex human, scientific and
+industrial challenges.
+</p>
+
+</div>
+
+
+<div class="research-card">
+
+<h3>
+Future Prototypes
+</h3>
+
+<p>
+Exploring pathways from research concepts toward future
+proof-of-concept systems, prototypes and technological
+demonstrations.
+</p>
+
+</div>
+
+</div>
+
+</section>
+
+
+<section id="publications" class="research">
+<div class="section-tag">06 — RESEARCH PORTFOLIO</div>
+<h2 class="section-title">Research, questions<br>and emerging ideas.</h2>
+<p class="section-intro">
+A curated overview of HalaLoya's independent research directions, working manuscripts and early-stage technology concepts. Research concepts are distinguished from peer-reviewed publications.
+</p>
+<div class="research-grid">
+<div class="research-card">
+<h3>AI-Assisted Geolocation Without GPS</h3>
+<p>Research on approaches to estimating location when GPS is unavailable, with attention to alternative signals, inference methods and practical limitations.</p>
+<p class="research-status">Working manuscript · Conference submissions reported</p>
+<a class="project-link" href="geolocation-ai.html">Research overview →</a>
+</div>
+<div class="research-card">
+<h3>Human Consciousness, Perception and AI</h3>
+<p>A theoretical framework exploring how the brain constructs perception, drawing on predictive processing, neuroscience and questions about artificial intelligence. It proposes directions for future empirical testing; it does not report original experiments.</p>
+<p class="research-status">Theoretical research draft · Experimental validation proposed</p>
+<a class="project-link" href="consciousness-perception-ai.html">Research overview →</a>
+</div>
+<div class="research-card">
+<h3>AI-Assisted Non-Invasive Neural Intent Detection</h3>
+<p>A proposed wearable, non-invasive approach to interpreting neural signals for assistive human–machine interaction, including potential communication support for people with motor impairments.</p>
+<p class="research-status">Early-stage research concept · Proof of concept not yet validated</p>
+<a class="project-link" href="brain-interface.html">Explore concept →</a>
+</div>
+<div class="research-card">
+<h3>AI × Nanotechnology for Environmental and Industrial Sensing</h3>
+<p>An exploratory direction combining nanoscale sensing and AI-assisted analysis for soil and environmental applications relevant to petroleum and industrial settings.</p>
+<p class="research-status">Exploratory research concept</p>
+<a class="project-link" href="nanotechnology.html">Explore concept →</a>
+</div>
+<div class="research-card">
+<h3>AI Applications in Space Exploration</h3>
+<p>An ongoing research and learning direction focused on how AI may support space-science workflows, intelligent systems and exploration challenges.</p>
+<p class="research-status">Exploratory research direction</p>
+<a class="project-link" href="ai-space-exploration.html">Explore research direction →</a>
+</div>
+</div>
+</section>
+
+<section id="my-projects" class="research">
+  <div class="section-tag">07 — NEUROTECHNOLOGY RESEARCH</div>
+  <h2 class="section-title">Non-Invasive<br>Neural Interface.</h2>
+  <p class="section-intro">
+    AI-assisted research into interpreting measurable neural signals to support assistive communication and human–machine interaction, without surgical brain implantation.
+    <br><br>
+    بحث لاستكشاف استخدام الذكاء الاصطناعي في تفسير الإشارات العصبية القابلة للقياس لدعم التواصل المساعد والتفاعل بين الإنسان والأجهزة، دون زرع جراحي داخل الدماغ.
+  </p>
+
+  <div class="projects-grid">
+    <article class="project">
+      <div class="project-number">CONCEPT VISUAL 01</div>
+      <img src="3aeaba13-34d6-44cc-96d5-2da3fb3a71e3.jpg"
+           alt="Concept image for the non-invasive neural interface research project"
+           loading="lazy"
+           style="width:100%;height:250px;object-fit:contain;background:#080b11;border-radius:12px;display:block;margin-bottom:18px;">
+      <h3>Neural Interface Concept</h3>
+      <p>A visual concept associated with the proposed non-invasive neural intent research direction.</p>
+      <a class="project-link" href="brain-interface.html">Explore research concept →</a>
+    </article>
+
+    <article class="project">
+      <div class="project-number">CONCEPT VISUAL 02</div>
+      <img src="Gemini_Generated_Image_xsmjbrxsmjbrxsmj.png"
+           alt="Additional visual concept for the non-invasive neural interface research project"
+           loading="lazy"
+           style="width:100%;height:250px;object-fit:contain;background:#080b11;border-radius:12px;display:block;margin-bottom:18px;">
+      <h3>Assistive Human–Machine Interaction</h3>
+      <p>A second visual concept for exploring future assistive interaction. These images do not demonstrate a validated working device.</p>
+      <a class="project-link" href="brain-interface.html">Research status and roadmap →</a>
+    </article>
+  </div>
+</section>
+
+
+
+<section id="contact" class="contact">
+
+<div class="section-tag">08 — CONTACT</div>
+
+<h2 class="section-title">
+Let's explore<br>what's next.
+</h2>
+
+<p class="section-intro">
+
+For research, innovation, collaboration and technology
+opportunities, get in touch with HalaLoya.
+
+</p>
+
+<a class="button primary" href="mailto:halas9370@gmail.com">
+Contact HalaLoya
+</a>
+
+</section>
+
+
+<footer>
+
+<span>
+© 2026 HalaLoya
+</span>
+
+<span>
+AI • Innovation • Research
+</span>
+
+</footer>
+
+
+
+
+
+<script>
+(function () {
+  const translations = {
+    "nav a[href=\"#about\"]": "عن هالالويا",
+    "nav a[href=\"about.html\"]": "نبذة عن هالة",
+    "nav a[href=\"portfolio.html\"]": "الملف المهني",
+    "nav a[href=\"#projects\"]": "المشروعات",
+    "nav a[href=\"#responsible\"]": "الذكاء الاصطناعي المسؤول",
+    "nav a[href=\"#research\"]": "الأبحاث",
+    "nav a[href=\"#publications\"]": "ملف الأبحاث",
+    "nav a[href=\"#development\"]": "البحث والتطوير",
+    "nav a[href=\"#contact\"]": "تواصل معنا",
+    ".hero .eyebrow": "الذكاء الاصطناعي • الابتكار • البحث",
+    ".hero h2": "حيث تلتقي الإمكانات البشرية بالتكنولوجيا الذكية.",
+    ".hero .hero-content > p": "منصة مستقلة للابتكار والبحث تستكشف الذكاء الاصطناعي والتكنولوجيا المسؤولة والتقنيات العصبية وتقنية النانو والأفكار العلمية الناشئة.",
+    ".hero .buttons .primary": "استكشفي المشروعات",
+    ".hero .buttons .button:not(.primary)": "استكشفي الأبحاث",
+    ".hero .buttons a[href=\"portfolio.html\"]": "الملف المهني",
+    "#about .section-tag": "01 — عن هالالويا",
+    "#about .section-title": "من الأفكار إلى<br>التجارب.",
+    "#about .about-text": "تستكشف هالالويا نقاط التقاء الذكاء الاصطناعي والإمكانات البشرية والتقنيات الناشئة.<br><br>وتجمع المنصة بين الأفكار والأبحاث والمفاهيم التجريبية بهدف تحويل التفكير متعدد التخصصات إلى حلول تقنية ذات قيمة.",
+    "#about .about-side": "<strong>الذكاء الاصطناعي</strong>أنظمة ذكية<br><br><strong>الإنسان</strong>ابتكار يتمحور حول الإنسان<br><br><strong>المستقبل</strong>تقنيات ناشئة",
+    "#projects .section-tag": "02 — الابتكار",
+    "#projects .section-title": "مشروعات قيد التطوير.",
+    "#projects .section-intro": "مجموعة من الأفكار التجريبية والمفاهيم التقنية التي تستكشف إمكانات جديدة في الذكاء الاصطناعي وعلوم الأعصاب وتقنية النانو والابتكار المسؤول.",
+    ".projects-grid .project:nth-child(1) .project-number": "المشروع 01",
+    ".projects-grid .project:nth-child(1) p": "منصة مدعومة بالذكاء الاصطناعي لمساندة النساء في مرحلة جديدة من الحياة عبر التفاعل الشخصي والذاكرة والذكاء العاطفي والتخطيط للرحلة الشخصية.",
+    ".projects-grid .project:nth-child(1) .project-link": "استكشاف المشروع ←",
+    ".projects-grid .project:nth-child(2) .project-number": "المشروع 02",
+    ".projects-grid .project:nth-child(2) h3": "واجهة دماغية غير جراحية",
+    ".projects-grid .project:nth-child(2) p": "استكشاف مفاهيم واجهات الدماغ والحاسوب المدعومة بالذكاء الاصطناعي بهدف تمكين التفاعل بين الإنسان والحاسوب دون زرع جراحي داخل الدماغ.",
+    ".projects-grid .project:nth-child(2) .project-link": "مفهوم بحثي ←",
+    ".projects-grid .project:nth-child(3) .project-number": "المشروع 03",
+    ".projects-grid .project:nth-child(3) p": "استكشاف تحليل ذكي للتربة والبيئة لتطبيقات مرتبطة بقطاع البترول من خلال الجمع بين تقنية النانو والاستشعار والذكاء الاصطناعي.",
+    ".projects-grid .project:nth-child(3) .project-link": "مفهوم بحثي ←",
+    ".projects-grid .project:nth-child(4) .project-number": "المشروع 04",
+    ".projects-grid .project:nth-child(4) h3": "الذكاء الاصطناعي المسؤول",
+    ".projects-grid .project:nth-child(4) p": "استكشاف أساليب عملية للشفافية والإشراف البشري والخصوصية والإنصاف والمساءلة في المنتجات والخدمات المدعومة بالذكاء الاصطناعي.",
+    ".projects-grid .project:nth-child(4) .project-link": "استكشاف المبادئ ←",
+    ".projects-grid .project:nth-child(5) .project-number": "المشروع 05",
+    ".projects-grid .project:nth-child(5) h3": "المساعد الذكي للحفر من HalaLoya",
+    ".projects-grid .project:nth-child(5) p": "نظام دعم قرار مقترح يجمع بين تحليل العينات والبيانات الجيولوجية قبل الحفر ومراقبة بيانات الحفر المتاحة لمساعدة المهندسين على تقييم المخاطر المحتملة.",
+    ".projects-grid .project:nth-child(5) .project-link": "مفهوم بحثي ←",
+    "#responsible .section-tag": "03 — الذكاء الاصطناعي المسؤول",
+    "#responsible .section-title": "تكنولوجيا بمسؤولية.",
+    "#responsible .responsible-box h3": "المسؤولية جزء من التصميم.",
+    "#responsible .responsible-box > p": "تستكشف هالالويا أساليب مسؤولة للذكاء الاصطناعي مع الاهتمام بالشفافية والإنصاف والخصوصية والمساءلة والإشراف البشري الفعّال. والهدف هو تطوير تكنولوجيا لا تقتصر على الابتكار، بل تراعي أيضًا القيم الإنسانية واحتياجات المجتمع.",
+    "#responsible .principle:nth-child(1)": "الشفافية",
+    "#responsible .principle:nth-child(2)": "الإنصاف",
+    "#responsible .principle:nth-child(3)": "الخصوصية",
+    "#responsible .principle:nth-child(4)": "الإشراف البشري",
+    "#research .section-tag": "04 — الأبحاث",
+    "#research .section-title": "أسئلة تستحق<br>الاستكشاف.",
+    "#research .section-intro": "اهتمامات بحثية متعددة التخصصات تربط الذكاء الاصطناعي بعلوم الأعصاب وتقنية النانو والطاقة والتكنولوجيا التي تتمحور حول الإنسان.",
+    "#research .research-card:nth-child(1) h3": "الذكاء الاصطناعي",
+    "#research .research-card:nth-child(1) p": "الذكاء الاصطناعي المسؤول، والأنظمة التي تتمحور حول الإنسان، ووكلاء الذكاء الاصطناعي، والتطبيقات الذكية والبنى الناشئة للذكاء الاصطناعي.",
+    "#research .research-card:nth-child(2) h3": "التقنيات العصبية",
+    "#research .research-card:nth-child(2) p": "واجهات الدماغ والحاسوب، والاستشعار غير الجراحي، وتفسير النوايا البشرية بمساعدة الذكاء الاصطناعي.",
+    "#research .research-card:nth-child(3) h3": "تقنية النانو",
+    "#research .research-card:nth-child(3) p": "استكشاف الاستشعار على المستوى النانوي والتحليل الذكي للتطبيقات البيئية والصناعية.",
+    "#research .research-card:nth-child(4) h3": "التقنيات الناشئة",
+    "#research .research-card:nth-child(4) p": "استكشاف متعدد التخصصات للطاقة والتكنولوجيا المتقدمة وأنظمة الإنسان والآلة المستقبلية.",
+    "#development .section-tag": "05 — البحث والتطوير",
+    "#development .section-title": "من الأسئلة إلى<br>الاحتمالات.",
+    "#development .section-intro": "تستكشف هالالويا التقنيات الناشئة من خلال نهج للبحث والتطوير يربط الأسئلة العلمية بالمفاهيم التجريبية والإمكانات التكنولوجية المستقبلية.",
+    "#development .research-card:nth-child(1) h3": "الأسئلة البحثية",
+    "#development .research-card:nth-child(1) p": "استكشاف الأسئلة العلمية والتقنية عند تقاطع الذكاء الاصطناعي وعلوم الأعصاب وتقنية النانو والتكنولوجيا التي تتمحور حول الإنسان.",
+    "#development .research-card:nth-child(2) h3": "المفاهيم التجريبية",
+    "#development .research-card:nth-child(2) p": "تطوير مفاهيم متعددة التخصصات يمكن استكشافها واختبارها وتحسينها من خلال البحث والتجربة وتقنيات الذكاء الاصطناعي الناشئة.",
+    "#development .research-card:nth-child(3) h3": "استكشاف التكنولوجيا",
+    "#development .research-card:nth-child(3) p": "بحث كيفية دمج التقنيات الناشئة لابتكار أساليب جديدة للتعامل مع التحديات الإنسانية والعلمية والصناعية المعقدة.",
+    "#development .research-card:nth-child(4) h3": "نماذج أولية مستقبلية",
+    "#development .research-card:nth-child(4) p": "استكشاف المسارات التي تنقل المفاهيم البحثية إلى أنظمة إثبات مفهوم ونماذج أولية وعروض تقنية مستقبلية.",
+    "#publications .section-tag": "06 — ملف الأبحاث",
+    "#publications .section-title": "أبحاث وأسئلة<br>وأفكار ناشئة.",
+    "#publications .section-intro": "نظرة منظمة على مسارات هالالويا البحثية المستقلة والمسودات البحثية والمفاهيم التقنية في مراحلها الأولى، مع التمييز بين المفاهيم البحثية والأبحاث المنشورة والمحكّمة.",
+    "#publications .research-card:nth-child(1) h3": "تحديد الموقع بمساعدة الذكاء الاصطناعي دون GPS",
+    "#publications .research-card:nth-child(1) p": "بحث في أساليب تقدير الموقع عند عدم توافر GPS، مع دراسة الإشارات البديلة وطرق الاستدلال والقيود العملية.",
+    "#publications .research-card:nth-child(1) .research-status": "مسودة بحثية قيد العمل · أُفيد بتقديمها إلى مؤتمرات",
+    "#publications .research-card:nth-child(1) .project-link": "عرض المسار البحثي ←",
+    "#publications .research-card:nth-child(2) h3": "الوعي البشري والإدراك والذكاء الاصطناعي",
+    "#publications .research-card:nth-child(2) p": "إطار نظري يستكشف كيفية بناء الدماغ للإدراك، مستندًا إلى المعالجة التنبؤية وعلوم الأعصاب وأسئلة الذكاء الاصطناعي. يقترح مسارات لاختبارات تجريبية مستقبلية ولا يعرض تجارب أصلية.",
+    "#publications .research-card:nth-child(2) .research-status": "مسودة بحث نظري · التحقق التجريبي مقترح",
+    "#publications .research-card:nth-child(2) .project-link": "عرض المسار البحثي ←",
+    "#publications .research-card:nth-child(3) h3": "اكتشاف النية العصبية غير الجراحي بمساعدة الذكاء الاصطناعي",
+    "#publications .research-card:nth-child(3) p": "تصور لنظام قابل للارتداء وغير جراحي يفسر الإشارات العصبية لدعم التفاعل المساعد بين الإنسان والآلة، بما في ذلك دعم التواصل للأشخاص ذوي صعوبات الحركة.",
+    "#publications .research-card:nth-child(3) .research-status": "مفهوم بحثي أولي · لم يتم التحقق من نموذج إثبات المفهوم بعد",
+    "#publications .research-card:nth-child(3) .project-link": "استكشاف المفهوم ←",
+    "#publications .research-card:nth-child(4) h3": "الذكاء الاصطناعي × تقنية النانو للاستشعار البيئي والصناعي",
+    "#publications .research-card:nth-child(4) p": "مسار استكشافي يجمع الاستشعار النانوي والتحليل بمساعدة الذكاء الاصطناعي لتطبيقات التربة والبيئة ذات الصلة بقطاع البترول والصناعة.",
+    "#publications .research-card:nth-child(4) .research-status": "مفهوم بحثي استكشافي",
+    "#publications .research-card:nth-child(4) .project-link": "استكشاف المفهوم ←",
+    "#publications .research-card:nth-child(5) h3": "تطبيقات الذكاء الاصطناعي في استكشاف الفضاء",
+    "#publications .research-card:nth-child(5) p": "مسار بحثي وتعليمي مستمر حول كيفية دعم الذكاء الاصطناعي للعلوم الفضائية والأنظمة الذكية وتحديات الاستكشاف.",
+    "#publications .research-card:nth-child(5) .research-status": "مسار بحثي استكشافي",
+    "#publications .research-card:nth-child(5) .project-link": "استكشاف المسار البحثي ←",
+    "#contact .section-tag": "08 — التواصل",
+    "#contact .section-title": "لنستكشف<br>الخطوة التالية.",
+    "#contact .section-intro": "للتواصل بشأن الأبحاث والابتكار والتعاون والفرص التقنية، تواصلي مع هالالويا.",
+    "#contact .button": "تواصلي مع هالالويا",
+    "#my-projects .section-tag": "07 — أبحاث التقنية العصبية",
+    "#my-projects .section-title": "واجهة عصبية<br>غير جراحية.",
+    "#my-projects .section-intro": "بحث مدعوم بالذكاء الاصطناعي لاستكشاف تفسير الإشارات العصبية القابلة للقياس لدعم التواصل المساعد والتفاعل بين الإنسان والآلة، دون زرع جراحي داخل الدماغ.<br><br>بحث لاستكشاف استخدام الذكاء الاصطناعي في تفسير الإشارات العصبية القابلة للقياس لدعم التواصل المساعد والتفاعل بين الإنسان والأجهزة، دون زرع جراحي داخل الدماغ.",
+    "#my-projects .project:nth-child(1) .project-number": "تصور بصري 01",
+    "#my-projects .project:nth-child(1) h3": "تصور الواجهة العصبية",
+    "#my-projects .project:nth-child(1) p": "تصور بصري مرتبط باتجاه البحث المقترح لرصد النوايا العصبية بوسائل غير جراحية.",
+    "#my-projects .project:nth-child(1) .project-link": "استكشفي المفهوم البحثي ←",
+    "#my-projects .project:nth-child(2) .project-number": "تصور بصري 02",
+    "#my-projects .project:nth-child(2) h3": "التفاعل المساعد بين الإنسان والآلة",
+    "#my-projects .project:nth-child(2) p": "تصور بصري ثانٍ لاستكشاف التفاعل المساعد مستقبلًا. لا تثبت الصورتان وجود جهاز عامل تم التحقق من صلاحيته.",
+    "#my-projects .project:nth-child(2) .project-link": "حالة البحث وخطة العمل ←"
+  };
+
+  const button = document.getElementById("language-toggle");
+  if (!button) return;
+
+  function setLanguage(language) {
+    Object.entries(translations).forEach(([selector, arabic]) => {
+      const element = document.querySelector(selector);
+      if (!element) return;
+      if (!element.dataset.englishHtml) element.dataset.englishHtml = element.innerHTML;
+      element.innerHTML = language === "ar" ? arabic : element.dataset.englishHtml;
+    });
+    document.documentElement.lang = language;
+    document.documentElement.dir = language === "ar" ? "rtl" : "ltr";
+    button.textContent = language === "ar" ? "العربية | EN" : "EN | العربية";
+    button.setAttribute("aria-label", language === "ar" ? "Switch to English" : "التبديل إلى العربية");
+    try { localStorage.setItem("halaloya-language", language); } catch (e) {}
+  }
+
+  button.addEventListener("click", function () {
+    setLanguage(document.documentElement.lang === "ar" ? "en" : "ar");
+  });
+
+  let savedLanguage = "en";
+  try { savedLanguage = localStorage.getItem("halaloya-language") || "en"; } catch (e) {}
+  setLanguage(savedLanguage === "ar" ? "ar" : "en");
+})();
+</script>
+
+  
+
+
+</body>
+</html>
